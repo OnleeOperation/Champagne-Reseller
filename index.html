@@ -1,0 +1,1645 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+  <!-- Preload the hero image so it is ready before first paint -->
+  <link rel="preload" as="image" href="assets/images/liv-kao-cellar-2400.jpg" fetchpriority="high">
+    <link rel='stylesheet' href='assets/css/fonts.css'>
+
+    <script>
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual'
+      }
+      window.scrollTo(0, 0)
+    </script>
+
+    <link href="assets/css/tailwind.output.css" rel="stylesheet" type="text/css" media="all" />
+
+    
+    
+
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width,initial-scale=1'><link rel='icon' type='image/svg+xml' href='assets/icons/favicon.svg'>
+  <meta
+  property='og:site_name'
+  content='Maison Éclat'
+>
+<meta
+  property='og:title'
+  content='Maison Éclat'
+>
+<meta
+  property='og:type'
+  content='website'
+>
+<meta
+  property='og:description'
+  content='Maison Éclat — a boutique champagne cellar in Milan&#39;s Brera district. Curating the finest Champagne AOC and select Italian sparkling wines since 1987.'
+><meta
+    property='og:image'
+    content='assets/images/liv-kao-cellar-2400.jpg'
+  >
+  <meta
+    property='og:image:width'
+    content='2400'
+  >
+  <meta
+    property='og:image:height'
+    content='1600'
+  ><meta
+  name='twitter:card'
+  content='summary_large_image'
+>
+<meta
+  name='twitter:title'
+  content='Maison Éclat'
+>
+<meta
+  name='twitter:description'
+  content='Maison Éclat — a boutique champagne cellar in Milan&#39;s Brera district. Curating the finest Champagne AOC and select Italian sparkling wines since 1987.'
+><meta
+    name='twitter:image'
+    content='assets/images/liv-kao-cellar-2400.jpg'
+  ><title>
+  Maison Éclat
+ &ndash; Champagne &amp; Fine Sparkling Wines</title>
+
+  <meta
+    name='description'
+    content='Maison Éclat — a boutique champagne cellar in Milan&#39;s Brera district. Curating the finest Champagne AOC and select Italian sparkling wines since 1987.'
+  >
+
+
+
+
+    <link rel="stylesheet" media="screen" href="assets/css/shopify-compiled.css">
+<!-- END app block -->
+
+  <style>
+    body {
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+
+    [data-split='heading'] {
+      visibility: visible !important;
+    }
+
+    nav .nav-link {
+      font-size: 1rem !important;
+      letter-spacing: 0.06em;
+    }
+
+    /* ── Text & colour consistency ──────────────────────────────────── */
+
+    /* Footer sits on a dark image — gray labels are too faint.
+       Lift them to a semi-transparent white so they read clearly
+       while staying visually subordinate to the body copy. */
+    .footer-section .label {
+      color: rgba(255, 255, 255, 0.55) !important;
+      font-size: clamp(0.88rem, 0.84rem + 0.16vw, 1rem) !important;
+      letter-spacing: 0.1em;
+    }
+
+    /* Footer body copy and links: fully off-white for legibility */
+    .footer-section .regular,
+    .footer-section a.regular {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 18px !important;
+    }
+
+    /* Lift only the smaller supporting text in the hero. */
+    #herotemplate--25275941716241__hero .regular {
+      font-size: 18px !important;
+    }
+    #herotemplate--25275941716241__hero .label {
+      font-size: clamp(0.86rem, 0.82rem + 0.14vw, 0.98rem) !important;
+    }
+
+    /* The bottom copy inside the fixed selection card was reading too small. */
+    #fixed-product-info-template--25275941716241__featured-products #product-subtitle-template--25275941716241__featured-products,
+    #fixed-product-info-template--25275941716241__featured-products .relative.w-full > p.regular {
+      font-size: 18px !important;
+    }
+    #fixed-product-info-template--25275941716241__featured-products #product-price-template--25275941716241__featured-products {
+      font-size: clamp(0.9rem, 0.86rem + 0.16vw, 1rem) !important;
+    }
+
+    /* Footer heading: pure white, strong contrast against dark image */
+    .footer-section .heading {
+      color: #ffffff;
+    }
+
+    /* Footer email input placeholder matches body copy opacity */
+    .footer-section input::placeholder {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* Footer border and submit arrow: consistent soft white */
+    .footer-section .border-off-white {
+      border-color: rgba(255, 255, 255, 0.35) !important;
+    }
+    .footer-section button svg {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Featured-products section: white background — ensure all text
+       stays dark and readable regardless of hover state */
+    #shopify-section-template--25275941716241__featured-products .heading,
+    #shopify-section-template--25275941716241__featured-products h2 {
+      color: #000;
+    }
+
+    /* Split section left column: light background → dark text */
+    #shopify-section-template--25275941716241__split .display,
+    #shopify-section-template--25275941716241__split .display-cursive,
+    #shopify-section-template--25275941716241__split .regular {
+      color: #000;
+    }
+    #shopify-section-template--25275941716241__split .regular {
+      font-size: 18px !important;
+    }
+
+    /* ── Scroll performance ─────────────────────────────────────────── */
+
+    /* Promote parallax wrappers to their own compositor layer.
+       backface-visibility:hidden is the lightest way to do this without
+       triggering layout — the browser rasterises the element once and
+       slides it on the GPU, avoiding main-thread repaints on scroll. */
+    .media-wrapper,
+    .parallax-height {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      contain: paint;
+      transform: translateZ(0);
+    }
+
+    /* Images inside parallax wrappers inherit the parent's compositor layer.
+       backface-visibility keeps them rasterised on the GPU without creating
+       separate layers for each image (which would hurt perf). */
+    .media-wrapper img {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      object-position: center center;
+      transform: translateZ(0);
+    }
+
+    #shopify-section-template--25275941716241__featured-products .product-row .col-span-4 img {
+      transition: none !important;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    /* The footer is tall and image-heavy; contain its paint work without
+       forcing the whole section into a massive compositor layer. */
+    .footer-section {
+      contain: paint;
+    }
+
+    /* Each section paints independently — a scroll animation in the
+       products section won't invalidate the hero or footer layers. */
+    .shopify-section > section,
+    .shopify-section > footer {
+      isolation: isolate;
+    }
+
+    @media (min-width: 768px) {
+      [data-featured-product-pin] {
+        position: sticky !important;
+        top: 7.5dvh;
+      }
+    }
+
+    /* On mobile, parallax-height creates an oversized paint buffer.
+       Remove that overhead on small screens. */
+    @media (max-width: 767px) {
+      .parallax-height {
+        height: 100% !important;
+      }
+
+      .media-wrapper,
+      .parallax-height,
+      .media-wrapper img {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+  <body id='top'>
+    <main>
+      <div id="shopify-section-template--25275941716241__navigation" class="shopify-section">
+
+<nav class='navigation fixed top-0 left-0 right-0 z-50 container py-4' data-navigation>
+  <div class='flex items-center justify-between'>
+    
+    <div class='flex z-3 items-center gap-4'>
+      <button
+        type='button'
+        class='hamburger-button relative w-[20px] h-[12px] block md:hidden cursor-pointer'
+        data-hamburger-toggle
+        aria-label='Toggle menu'
+        aria-expanded='false'
+      >
+        <span class='hamburger-line block absolute h-[2px] w-full left-0 top-0'></span>
+        <span class='hamburger-line block absolute h-[2px] w-full left-0 top-[5px]'></span>
+        <span class='hamburger-line block absolute h-[2px] w-full left-0 top-[10px]'></span>
+      </button>
+      <a
+        data-underline-link
+        href='#selection'
+        class='regular nav-link hidden md:block'
+        data-split='heading'
+        data-split-reveal='words'
+        data-split-type='load'
+
+      >
+        Collection
+      </a>
+      <a
+        data-underline-link
+        href='#provenance'
+        class='regular nav-link hidden md:block'
+        data-split='heading'
+        data-split-reveal='words'
+        data-split-type='load'
+
+      >
+        Provenance
+      </a>
+    </div>
+
+    
+    <a
+      href='#top'
+      data-flip-element='wrapper-nav'
+      class='absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-24 aspect-video flex items-center justify-center'
+      
+        data-scroll-to='#top'
+      
+    >
+      
+      <div class='nav-static-logo w-full h-full'>
+        
+
+
+
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' class='w-full h-full' aria-label='Maison Éclat'>
+  <text x='160' y='76' font-family='Georgia, "Times New Roman", serif' font-size='48' fill='white' text-anchor='middle' letter-spacing='10'>MAISON</text>
+  <line x1='44' y1='88' x2='276' y2='88' stroke='white' stroke-width='0.8' opacity='0.6'/>
+  <text x='160' y='148' font-family='Georgia, "Times New Roman", serif' font-size='60' fill='white' text-anchor='middle' letter-spacing='3' font-style='italic'>Éclat</text>
+</svg>
+
+
+
+      </div>
+    </a>
+
+    
+    <div class='flex z-3 items-center gap-4'>
+      <a
+        data-underline-link
+        href='#contact'
+        class='regular nav-link hidden md:block'
+        data-split='heading'
+        data-split-reveal='words'
+        data-split-type='load'
+
+      >
+        Contact
+      </a>
+    </div>
+
+    
+    <aside
+      class='mobile-menu h-dvh w-screen fixed top-0 left-0 z-2 container py-12 bg-black text-off-white md:hidden'
+      data-mobile-menu
+    >
+      <div class='h-full w-full items-center justify-center flex flex-col gap-6'>
+        <a
+          data-underline-link
+          href='#selection'
+          class='heading'
+        >
+          Collection
+        </a>
+        <a
+          data-underline-link
+          href='#provenance'
+          class='heading'
+        >
+          Provenance
+        </a>
+        <a
+          data-underline-link
+          href='#contact'
+          class='heading'
+        >
+          Contact
+        </a>
+      </div>
+    </aside>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const nav = document.querySelector('[data-navigation]')
+    const hamburger = document.querySelector('[data-hamburger-toggle]')
+    const mobileMenu = document.querySelector('[data-mobile-menu]')
+
+    if (!hamburger || !mobileMenu || !nav) return
+
+    hamburger.addEventListener('click', function () {
+      const isOpen = hamburger.classList.contains('is-open')
+
+      if (isOpen) {
+        // Close menu
+        hamburger.classList.remove('is-open')
+        hamburger.setAttribute('aria-expanded', 'false')
+        mobileMenu.classList.remove('is-open')
+        nav.classList.remove('menu-open')
+        document.body.style.overflow = ''
+      } else {
+        // Open menu
+        hamburger.classList.add('is-open')
+        hamburger.setAttribute('aria-expanded', 'true')
+        mobileMenu.classList.add('is-open')
+        nav.classList.add('menu-open')
+        document.body.style.overflow = 'hidden'
+      }
+    })
+
+    // Close menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        hamburger.classList.remove('is-open')
+        hamburger.setAttribute('aria-expanded', 'false')
+        mobileMenu.classList.remove('is-open')
+        nav.classList.remove('menu-open')
+        document.body.style.overflow = ''
+      })
+    })
+  })
+</script>
+
+
+</div><div id="shopify-section-template--25275941716241__hero" class="shopify-section">
+
+<section
+  id='herotemplate--25275941716241__hero'
+  class='relative min-h-160 md:min-h-dvh overflow-hidden text-off-white'
+  data-header-theme='light'
+  data-section-id='template--25275941716241__hero'
+>
+  
+<div data-hero-background class='absolute inset-0 z-0 overflow-hidden'>
+    
+      
+        <div data-hero-media data-hero-video-wrapper class='w-full h-full'>
+          
+
+
+
+<div
+  class='media-wrapper w-full h-full relative overflow-hidden w-full h-full'
+  
+    data-scroll
+  
+  
+    data-scroll-speed='-0.5'
+>
+  
+    
+      <img src="assets/images/liv-kao-cellar-2400.jpg" alt="" width="2400" height="1600" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-cover" fetchpriority="high" loading="eager" decoding="async">
+    
+  
+</div>
+
+        </div>
+      
+    
+    <div
+      class='absolute inset-0 bg-black'
+      style='opacity: 0.0;'
+      data-scroll
+      data-scroll-event-progress='heroOverlayProgress-template--25275941716241__hero'
+      data-initial-opacity='0.0'
+    ></div>
+  </div>
+
+  
+  <div class='relative z-10 min-h-160 md:min-h-screen flex flex-col container py-4'>
+    
+    <div class='grow flex items-center justify-center w-full'>
+      
+        
+          <style data-shopify>
+            /* Hide the static navigation logo when Hero is present to avoid duplicates/flash */
+            .nav-static-logo {
+              display: none;
+            }
+          </style>
+        
+
+        <div
+          class='w-[60%] md:w-full max-w-lg aspect-video flex items-center justify-center'
+          
+            data-flip-element='wrapper-hero'
+          
+        >
+          <div
+            
+              data-flip-element='target'
+            
+            class='w-full h-full aspect-video pointer-events-none'
+          >
+            
+            
+
+
+
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' class='w-full h-full' aria-label='Maison Éclat'>
+  <text x='160' y='76' font-family='Georgia, "Times New Roman", serif' font-size='48' fill='white' text-anchor='middle' letter-spacing='10'>MAISON</text>
+  <line x1='44' y1='88' x2='276' y2='88' stroke='white' stroke-width='0.8' opacity='0.6'/>
+  <text x='160' y='148' font-family='Georgia, "Times New Roman", serif' font-size='60' fill='white' text-anchor='middle' letter-spacing='3' font-style='italic'>Éclat</text>
+</svg>
+
+
+
+          </div>
+        </div>
+      
+    </div>
+
+    
+    <div class='flex flex-col md:flex-row grow items-start md:items-end justify-end md:justify-between gap-4 pb-4'>
+      
+      <div class='max-w-xs md:max-w-xs space-y-4'>
+        
+
+        
+          <p
+            class='regular'
+            data-split='heading'
+            data-split-reveal='lines'
+            data-split-type='load'
+          >
+            Exceptional champagne, curated with care and presented with intention — selected for discerning restaurants, intimate gatherings, and unforgettable moments.
+          </p>
+        
+
+        <span data-reveal-group='load'>
+          
+            
+
+
+
+<a
+
+    href='#selection'
+
+  data-underline-link='alt'
+  class='button-hover group relative inline-flex items-center label text-inherit mb-2 cursor-pointer '
+>
+  <div class='relative overflow-hidden inline-flex items-center'>
+    
+    <span aria-hidden='true' class='button-icon-sweep'>
+      <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+        <g stroke='currentColor' stroke-width='.75'>
+          <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+        </g>
+        <defs>
+          <clipPath>
+            <path d='M0 0h19v7.839H0z' />
+          </clipPath>
+        </defs>
+      </svg>
+    </span>
+
+    
+    <span class='button-text'>Explore Collection</span>
+
+    
+    <span aria-hidden='true' class='button-icon-default'>
+      <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+        <g stroke='currentColor' stroke-width='.75'>
+          <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+        </g>
+        <defs>
+          <clipPath>
+            <path d='M0 0h19v7.839H0z' />
+          </clipPath>
+        </defs>
+      </svg>
+    </span>
+  </div>
+</a>
+
+          
+        </span>
+      </div>
+
+      
+      
+        <div class='hidden md:block'>
+          <p
+            class='label'
+            data-split='heading'
+            data-split-reveal='words'
+            data-split-type='load'
+          >
+            Collection Below
+          </p>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+  // Force video playback — falls back to canvas frame-seeking when autoplay
+  // is blocked (iOS Low Power Mode, Data Saver, etc.)
+  (function() {
+    const wrapper = document.querySelector('[data-hero-video-wrapper]');
+    if (!wrapper) return;
+
+    const video = wrapper.querySelector('video');
+    if (!video) return;
+
+    function canvasFallback() {
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+
+      canvas.className = video.className;
+      canvas.width = video.videoWidth;
+      canvas.height = video.videoHeight;
+      video.style.display = 'none';
+      video.parentNode.insertBefore(canvas, video);
+
+      const shouldLoop = video.loop;
+      const step = 1 / 25;
+      let stopped = false;
+
+      video.onseeked = function() {
+        if (stopped) return;
+        ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+
+        if (video.currentTime + step < video.duration) {
+          requestAnimationFrame(() => { video.currentTime += step; });
+        } else if (shouldLoop) {
+          requestAnimationFrame(() => { video.currentTime = 0; });
+        } else {
+          stopped = true;
+        }
+      };
+
+      video.currentTime = 0;
+    }
+
+    function attemptPlay() {
+      const playPromise = video.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          if (video.readyState >= 1) {
+            canvasFallback();
+          } else {
+            video.addEventListener('loadedmetadata', canvasFallback, { once: true });
+          }
+        });
+      }
+    }
+
+    if (video.readyState >= 2) {
+      attemptPlay();
+    } else {
+      video.addEventListener('loadeddata', attemptPlay, { once: true });
+    }
+  })();
+
+  window.addEventListener('heroOverlayProgress-template--25275941716241__hero', (e) => {
+    const overlay = document.querySelector('[data-scroll-event-progress="heroOverlayProgress-template--25275941716241__hero"]')
+    if (overlay) {
+      const initialOpacity = parseFloat(overlay.getAttribute('data-initial-opacity') || 0)
+      const progress = e.detail.progress / 2
+      overlay.style.opacity = initialOpacity + (1 - initialOpacity) * progress
+    }
+  })
+</script>
+
+
+</div><span id="selection" style="position:relative;display:block;visibility:hidden;scroll-margin-top:80px;"></span><div id="shopify-section-template--25275941716241__featured-products" class="shopify-section">
+
+
+<section id='featured-productstemplate--25275941716241__featured-products' class='py-20 container' data-section-id='template--25275941716241__featured-products'>
+  
+    <h2
+      data-split='heading'
+      data-split-reveal='words'
+      class='heading text-center text-black mb-20'
+    >
+      Our Selection
+    </h2>
+  
+
+  
+  
+
+  
+  <div class='block md:hidden'>
+    <div class='custom-grid gap-y-8'>
+      
+        
+        <div class='col-span-4'>
+          
+            
+
+
+
+<article class='group relative'>
+  
+  <a href='#contact' class='block relative overflow-hidden mb-1 md:mb-2 bg-gray/20'>
+    <div class='aspect-3/4 relative'>
+      
+        
+        <img src="assets/images/filipp-romanovski-blanc-1600.jpg" alt="Blanc de Blancs" width="1066" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-500">        
+      
+
+      
+      
+    </div>
+  </a>
+
+  
+  <div class='flex items-center justify-between'>
+    <h3 class='regular text-black'>
+      Blanc de Blancs
+    </h3>
+
+    <div class='flex items-baseline gap-2'>
+      
+        <p class='label text-black'>
+          
+          From €180.00
+        </p>
+      
+    </div>
+  </div>
+</article>
+
+          
+        </div>
+      
+        
+        <div class='col-span-4'>
+          
+            
+
+
+
+<article class='group relative'>
+  
+  <a href='#contact' class='block relative overflow-hidden mb-1 md:mb-2 bg-gray/20'>
+    <div class='aspect-3/4 relative'>
+      
+        
+        <img src="assets/images/sung-jin-cho-noirs-1600.jpg" alt="Blanc de Noirs" width="1065" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-500">        
+      
+
+      
+      
+    </div>
+  </a>
+
+  
+  <div class='flex items-center justify-between'>
+    <h3 class='regular text-black'>
+      Blanc de Noirs
+    </h3>
+
+    <div class='flex items-baseline gap-2'>
+      
+        <p class='label text-black'>
+          
+          From €165.00
+        </p>
+      
+    </div>
+  </div>
+</article>
+
+          
+        </div>
+      
+        
+        <div class='col-span-4'>
+          
+            
+
+
+
+<article class='group relative'>
+  
+  <a href='#contact' class='block relative overflow-hidden mb-1 md:mb-2 bg-gray/20'>
+    <div class='aspect-3/4 relative'>
+      
+        
+        <img src="assets/images/olivier-amyot-prestige-1600.jpg" alt="Prestige Cuvée" width="1066" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-500">        
+      
+
+      
+      
+    </div>
+  </a>
+
+  
+  <div class='flex items-center justify-between'>
+    <h3 class='regular text-black'>
+      Prestige Cuvée
+    </h3>
+
+    <div class='flex items-baseline gap-2'>
+      
+        <p class='label text-black'>
+          
+          From €320.00
+        </p>
+      
+    </div>
+  </div>
+</article>
+
+          
+        </div>
+      
+    </div>
+  </div>
+
+  
+  <div class='relative hidden md:block'>
+    <div class='flex flex-col gap-4'>
+      
+      <div class='absolute top-0 left-0 w-full h-full pointer-events-none z-30'>
+        <div class='relative h-140 md:h-[85dvh]' data-featured-product-pin>
+          <div class='custom-grid h-full'>
+            <div class='col-start-5 col-span-4 pointer-events-auto h-full relative z-40'>
+              
+              <a
+                id='fixed-product-info-template--25275941716241__featured-products'
+                href='#contact'
+                class='group flex flex-col justify-between items-center text-center custom-border border-2 bg-off-white hover:bg-black transition-colors duration-300 relative py-8 px-4 h-full no-underline'
+              >
+                <div class='relative'>
+                  <span
+                    class='text-gray absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 label'
+                  >
+                    <span id='sourcing-tag-template--25275941716241__featured-products'>
+                      CdB
+                    </span>
+                  </span>
+                  <svg
+                    xmlns='http://www.w3.org/2000/svg'
+                    viewBox='0 0 44 38'
+                    fill='none'
+                    class='text-gray transition-colors duration-300 w-12'
+                  >
+                    <path d="M22 0.5C33.9454 0.5 43.5 8.84902 43.5 19C43.5 29.151 33.9454 37.5 22 37.5C10.0546 37.5 0.5 29.151 0.5 19C0.5 8.84902 10.0546 0.5 22 0.5Z" stroke='currentColor'/>
+                  </svg>
+                </div>
+                <div class='flex flex-col gap-2'>
+                  <h3
+                    id='product-title-template--25275941716241__featured-products'
+                    class='medium text-black transition-colors duration-300 group-hover:text-white'
+                  >
+                    Blanc de Blancs
+                  </h3>
+                  <p
+                    id='product-price-template--25275941716241__featured-products'
+                    class='label text-black transition-colors duration-300 group-hover:text-white'
+                  >
+                    €180.00
+                  </p>
+                </div>
+                <div class='relative w-full'>
+                  <p
+                    id='product-subtitle-template--25275941716241__featured-products'
+                    class='regular text-gray transition-opacity duration-300 group-hover:opacity-0'
+                  >
+                    Pure, luminous, and endlessly precise.
+                  </p>
+                  <p class='regular absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center text-gray opacity-0 transition-opacity duration-300 group-hover:opacity-100 pointer-events-none'>
+                    Click to shop
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+        
+
+        <div
+          class='product-row custom-grid min-h-140 md:min-h-[85dvh]'
+          data-product-title='Blanc de Blancs'
+          data-product-price='Starts at €180.00'
+          data-product-subtitle='Pure, luminous, and endlessly precise.'
+          data-product-sourcing='CdB'
+          data-product-url='#contact'
+          data-section-id='template--25275941716241__featured-products'
+          
+        >
+          
+          <div
+            class='col-span-4 relative z-10 overflow-hidden bg-gray/40 h-full'
+          >
+            <img src="assets/images/filipp-romanovski-blanc-1600.jpg" alt="Blanc de Blancs" width="1066" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+
+          
+          <div class='col-start-9 col-span-4 relative z-10 overflow-hidden h-full'>
+            
+            
+
+
+
+<div
+  class='media-wrapper w-full h-full relative overflow-hidden w-full parallax-height'
+  
+    data-scroll
+  
+  
+    data-scroll-speed='-0.25'
+>
+  
+    
+      <img src="assets/images/glass-clicquot-1400.jpg" alt="" width="787" height="1400" loading="lazy" decoding="async" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-cover">
+    
+
+  
+</div>
+
+          </div>
+        </div>
+      
+        
+
+        <div
+          class='product-row custom-grid min-h-140 md:min-h-[85dvh]'
+          data-product-title='Blanc de Noirs'
+          data-product-price='Starts at €165.00'
+          data-product-subtitle='Deep, structured, and quietly powerful.'
+          data-product-sourcing='MdR'
+          data-product-url='#contact'
+          data-section-id='template--25275941716241__featured-products'
+          
+        >
+          
+          <div
+            class='col-span-4 relative z-10 overflow-hidden bg-gray/40 h-full'
+          >
+            <img src="assets/images/sung-jin-cho-noirs-1600.jpg" alt="Blanc de Noirs" width="1065" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+
+          
+          <div class='col-start-9 col-span-4 relative z-10 overflow-hidden h-full'>
+            
+            
+
+
+
+<div
+  class='media-wrapper w-full h-full relative overflow-hidden w-full parallax-height'
+  
+    data-scroll
+  
+  
+    data-scroll-speed='-0.25'
+>
+  
+    
+      <img src="assets/images/artur-ament-cellar-1800.jpg" alt="" width="965" height="1800" loading="lazy" decoding="async" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-cover">
+    
+
+  
+</div>
+
+          </div>
+        </div>
+      
+        
+
+        <div
+          class='product-row custom-grid min-h-140 md:min-h-[85dvh]'
+          data-product-title='Prestige Cuvée'
+          data-product-price='Starts at €320.00'
+          data-product-subtitle='Rare, complex, and memorably profound.'
+          data-product-sourcing='GC'
+          data-product-url='#contact'
+          data-section-id='template--25275941716241__featured-products'
+          
+        >
+          
+          <div
+            class='col-span-4 relative z-10 overflow-hidden bg-gray/40 h-full'
+          >
+            <img src="assets/images/olivier-amyot-prestige-1600.jpg" alt="Prestige Cuvée" width="1066" height="1600" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+
+          
+          <div class='col-start-9 col-span-4 relative z-10 overflow-hidden h-full'>
+            
+            
+
+
+
+<div
+  class='media-wrapper w-full h-full relative overflow-hidden w-full parallax-height'
+  
+    data-scroll
+  
+  
+    data-scroll-speed='-0.25'
+>
+  
+    
+      <img src="assets/images/angel-luciano-table-2200.jpg" alt="" width="2200" height="1466" loading="lazy" decoding="async" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-cover">
+    
+
+  
+</div>
+
+          </div>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const section = document.querySelector('[data-section-id="template--25275941716241__featured-products"]')
+    if (!section) return
+
+    const productRows = section.querySelectorAll('.product-row')
+    const productLink = document.getElementById('fixed-product-info-template--25275941716241__featured-products')
+    const title = document.getElementById('product-title-template--25275941716241__featured-products')
+    const price = document.getElementById('product-price-template--25275941716241__featured-products')
+    const subtitle = document.getElementById('product-subtitle-template--25275941716241__featured-products')
+    const sourcing = document.getElementById('sourcing-tag-template--25275941716241__featured-products')
+
+    function setProduct(row) {
+      if (!row) return
+      if (productLink) productLink.href = row.dataset.productUrl || '#contact'
+      if (title) title.textContent = row.dataset.productTitle || ''
+      if (price) price.textContent = row.dataset.productPrice || ''
+      if (subtitle) subtitle.textContent = row.dataset.productSubtitle || ''
+      if (sourcing) sourcing.textContent = row.dataset.productSourcing || ''
+    }
+
+    setProduct(productRows[0])
+
+    const observer = new IntersectionObserver(function (entries) {
+      let active = null
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return
+        if (!active || entry.intersectionRatio > active.intersectionRatio) active = entry
+      })
+      if (active) setProduct(active.target)
+    }, {
+      threshold: [0.35, 0.5, 0.65],
+      rootMargin: '-20% 0px -20% 0px'
+    })
+
+    productRows.forEach(function (row) {
+      observer.observe(row)
+    })
+  })
+</script>
+
+
+</div><span id="provenance" style="position:relative;display:block;visibility:hidden;scroll-margin-top:80px;"></span><div id="shopify-section-template--25275941716241__split" class="shopify-section">
+
+<section
+  class='relative overflow-hidden container custom-grid min-h-120 md:min-h-screen pb-20'
+  
+>
+  
+  <div class='col-span-4 md:col-span-5 relative z-10 order-2 md:order-1'>
+    <div
+      
+        data-scroll
+        data-scroll-speed='-0.15'
+      
+      class='w-full h-full flex flex-col justify-center'
+    >
+      
+      
+        
+
+<div class='mb-8 md:mb-16'>
+  
+    <h2
+      class='display relative text-black mb-2'
+      data-split='heading'
+      data-split-reveal='chars'
+      
+    >
+      Where Pleasure
+    </h2>
+  
+
+  
+    <h3
+      class='display-cursive relative ml-8 md:ml-20 -mt-6 md:-mt-12 whitespace-nowrap text-black'
+      data-split='heading'
+      data-split-reveal='chars'
+      
+    >
+      Meets Memory
+    </h3>
+  
+</div>
+
+      
+
+      
+      
+        <p
+          class='regular text-black max-w-md md:ml-20 mb-8'
+          data-split='heading'
+          data-split-reveal='lines'
+          
+          
+        >
+          Exceptional champagne begins with terroir, time, and care, which is why we source exclusively from the Champagne AOC and select Italian sparkling estates, choosing growers who share our reverence for the land and the craft.
+        </p>
+      
+
+      
+      
+        <span
+          class='md:ml-20'
+          data-reveal-group='scroll'
+          data-delay='0'
+        >
+          
+
+
+
+<a
+
+    href='#contact'
+
+  data-underline-link='alt'
+  class='button-hover group relative inline-flex items-center label text-inherit mb-2 cursor-pointer '
+>
+  <div class='relative overflow-hidden inline-flex items-center'>
+
+    <span aria-hidden='true' class='button-icon-sweep'>
+      <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+        <g stroke='currentColor' stroke-width='.75'>
+          <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+        </g>
+        <defs>
+          <clipPath>
+            <path d='M0 0h19v7.839H0z' />
+          </clipPath>
+        </defs>
+      </svg>
+    </span>
+
+
+    <span class='button-text'>Get in Touch</span>
+
+    
+    <span aria-hidden='true' class='button-icon-default'>
+      <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+        <g stroke='currentColor' stroke-width='.75'>
+          <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+        </g>
+        <defs>
+          <clipPath>
+            <path d='M0 0h19v7.839H0z' />
+          </clipPath>
+        </defs>
+      </svg>
+    </span>
+  </div>
+</a>
+
+        </span>
+      
+    </div>
+  </div>
+
+  
+  <div class='col-span-4 md:col-start-7 md:col-span-6 lg:col-span-7 relative z-0 overflow-hidden order-1 md:order-2 min-h-80 md:min-h-[120dvh]'>
+    
+
+
+
+<div
+  class='media-wrapper w-full h-full relative overflow-hidden w-full parallax-height'
+  
+    data-scroll
+  
+  
+    data-scroll-speed='-0.5'
+>
+  
+    
+      <img src="assets/images/lomig-cellar-2200.jpg" alt="" width="1650" height="2200" loading="lazy" decoding="async" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-cover">
+    
+  
+</div>
+
+  </div>
+
+  
+  
+  
+</section>
+
+
+</div>
+    </main>
+    <span id="contact" style="position:relative;display:block;visibility:hidden;scroll-margin-top:80px;"></span><div id="shopify-section-footer" class="shopify-section">
+
+
+
+<footer
+  class='footer-section relative w-full overflow-hidden min-h-160 md:h-[200dvh] pt-0 md:pt-20'
+  data-header-theme='light'
+>
+  
+  <div class='hidden md:block absolute inset-0 w-full h-full overflow-hidden'>
+    
+      <div
+        data-scroll
+        data-scroll-speed='-0.5'
+        class='absolute inset-0 w-full' style='top: 0; bottom: -40%;'
+      >
+        <img src="assets/images/adrien-olichon-footer-2400.jpg" alt="" width="2400" height="1600" loading="lazy" decoding="async" class="w-full h-full object-cover object-center z-0 block" style="object-position: center 20%;">
+        <div class='absolute inset-0 bg-brown z-10 pointer-events-none' style='opacity: 0.4;'></div>
+      </div>
+    
+  </div>
+
+  
+  <div class='footer-top md:hidden relative min-h-100'>
+    
+    
+      <div class='absolute inset-0 w-full h-full overflow-hidden'>
+        <img src="assets/images/liv-kao-cellar-2400.jpg" alt="" width="2400" height="1600" loading="lazy" decoding="async" class="w-full h-full object-cover z-0 block" style="object-position: center 20%;">
+        <div
+          class='absolute inset-0 bg-brown z-10 pointer-events-none footer-overlay-mobile'
+          style='opacity: 0.4;'
+        ></div>
+      </div>
+    
+
+    
+    <div class='container relative z-10 py-20'>
+      <div class='custom-grid gap-y-8'>
+        <div class='col-span-4'>
+          <h2
+            data-split='heading'
+            data-split-reveal='words'
+            class='heading text-off-white'
+          >
+            Not Just Champagne,<br />
+A Living Tradition.
+          </h2>
+        </div>
+
+        <div class='col-span-4 pt-8'>
+          <div class='flex flex-col'>
+            <h3
+              data-split='heading'
+              data-split-reveal='words'
+              class='label text-gray mb-4'
+            >
+              Join The List
+            </h3>
+            <p
+              data-split='heading'
+              data-split-reveal='lines'
+              class='regular text-off-white mb-6'
+            >
+              Become a member of Maison Éclat to receive exclusive cellar notes and first access to new arrivals.
+            </p>
+
+            <form method="post" action="#contact" id="contact_form_mobile" accept-charset="UTF-8" class="w-full" data-newsletter-form data-reveal-group="scroll" data-start="clamp(top 95%)"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type='hidden' name='contact[tags]' value='newsletter'>
+
+              <div class='relative flex items-center border-b border-off-white pb-1.5 transition-opacity duration-300 hover:opacity-100'>
+                <input
+                  type='email'
+                  name='contact[email]'
+                  class='w-full bg-transparent border-none placeholder-off-white focus:ring-0 focus:outline-none regular px-0 text-off-white'
+                  placeholder='Email'
+                  required
+                >
+                <button
+                  type='submit'
+                  class='ml-4 cursor-pointer text-gray hover:text-gray/40 transition-colors w-6'
+                  aria-label='Join the Maison Éclat newsletter'
+                >
+                  <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+                    <g stroke='currentColor' stroke-width='.75'>
+                      <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+                    </g>
+                    <defs>
+                      <clipPath>
+                        <path d='M0 0h19v7.839H0z' />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+              </div><p class='sr-only' aria-live='polite' data-form-note></p></form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class='footer-bottom md:hidden bg-black py-12'>
+    <div class='container'>
+      <div class='flex flex-col gap-12'>
+        <div class='custom-grid gap-y-8'>
+          <div class='col-span-4 mb-4'>
+            <p
+              data-split='heading'
+              data-split-reveal='lines'
+              data-split-start='clamp(top 90%)'
+              class='regular text-off-white'
+            >
+              Fine champagne and sparkling wines, thoughtfully curated from the Champagne AOC and select Italian estates — presented with intention for those who understand that the finest moments deserve the finest glass.
+            </p>
+          </div>
+
+          <div class='col-span-2'>
+            <h4
+              class='label text-gray mb-6'
+              data-split='heading'
+              data-split-reveal='words'
+              data-split-start='clamp(top 90%)'
+            >
+              Navigate
+            </h4>
+            <ul class='flex flex-col gap-2 w-fit [&>li]:w-fit [&>li>a]:w-fit'>
+              <li>
+                <a
+                  data-underline-link
+                  href='#top'
+                  class='regular text-off-white'
+                >
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                >
+                  Collection
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#provenance'
+                  class='regular text-off-white'
+                >
+                  Provenance
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#contact'
+                  class='regular text-off-white'
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class='col-span-2'>
+            <h4
+              class='label text-gray mb-6'
+              data-split='heading'
+              data-split-reveal='words'
+              data-split-start='clamp(top 90%)'
+            >
+              Selection
+            </h4>
+            <ul class='flex flex-col gap-2 w-fit [&>li]:w-fit [&>li>a]:w-fit'>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                >
+                  Blanc de Blancs
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                >
+                  Blanc de Noirs
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                >
+                  Prestige Cuvée
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class='custom-grid items-center gap-y-4'>
+          <div class='col-span-4 order-last'>
+            <p class='regular text-off-white'>Maison Éclat © 2026
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class='hidden md:block container relative z-10 w-full h-full py-12'>
+    <div class='flex flex-col justify-end h-full gap-12'>
+      
+      <div class='custom-grid gap-y-8'>
+        <div
+          class='col-span-6'
+        >
+          <h2
+            data-split='heading'
+            data-split-reveal='words'
+            class='heading text-off-white'
+          >
+            Not Just Champagne,<br />
+A Living Tradition.
+          </h2>
+        </div>
+
+        <div
+          class='col-span-3 col-start-9'
+        >
+          <div class='flex flex-col'>
+            <h3
+              data-split='heading'
+              data-split-reveal='words'
+              class='label text-gray mb-4'
+            >
+              Join The List
+            </h3>
+            <p
+              data-split='heading'
+              data-split-reveal='lines'
+              class='regular text-off-white mb-6'
+            >
+              Become a member of Maison Éclat to receive exclusive cellar notes and first access to new arrivals.
+            </p>
+
+            <form method="post" action="#contact" id="contact_form_desktop" accept-charset="UTF-8" class="w-full" data-newsletter-form data-reveal-group="scroll" data-start="clamp(top 95%)"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type='hidden' name='contact[tags]' value='newsletter'>
+
+              <div class='relative flex items-center border-b border-off-white pb-1.5 transition-opacity duration-300 hover:opacity-100'>
+                <input
+                  type='email'
+                  name='contact[email]'
+                  class='w-full bg-transparent border-none placeholder-off-white focus:ring-0 focus:outline-none regular px-0 text-off-white'
+                  placeholder='Email'
+                  required
+                >
+                <button
+                  type='submit'
+                  class='ml-4 cursor-pointer text-gray hover:text-gray/40 transition-colors w-6'
+                  aria-label='Join the Maison Éclat newsletter'
+                >
+                  <svg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 19 8'>
+                    <g stroke='currentColor' stroke-width='.75'>
+                      <path d='m14.931 7.652 3.733-3.733L14.931.187M18.664 3.92H0' />
+                    </g>
+                    <defs>
+                      <clipPath>
+                        <path d='M0 0h19v7.839H0z' />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+              </div><p class='sr-only' aria-live='polite' data-form-note></p></form>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class='flex flex-col gap-10'>
+        <div class='custom-grid gap-y-8'>
+          <div class='col-span-3'>
+            <p
+              data-split='heading'
+              data-split-reveal='lines'
+              data-split-start='clamp(top 90%)'
+              class='regular text-off-white'
+            >
+              Fine champagne and sparkling wines, thoughtfully curated from the Champagne AOC and select Italian estates — presented with intention for those who understand that the finest moments deserve the finest glass.
+            </p>
+          </div>
+
+          <div class='col-start-9 col-span-2'>
+            <h4
+              class='label text-gray mb-6'
+              data-split='heading'
+              data-split-reveal='words'
+              data-split-start='clamp(top 90%)'
+            >
+              Navigate
+            </h4>
+            <ul class='flex flex-col gap-2 w-fit [&>li]:w-fit [&>li>a]:w-fit'>
+              <li>
+                <a
+                  data-underline-link
+                  href='#top'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Collection
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#provenance'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Provenance
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#contact'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class='col-start-11 col-span-2'>
+            <h4
+              class='label text-gray mb-6'
+              data-split='heading'
+              data-split-reveal='words'
+              data-split-start='clamp(top 90%)'
+            >
+              Selection
+            </h4>
+            <ul class='flex flex-col gap-2 w-fit [&>li]:w-fit [&>li>a]:w-fit'>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Blanc de Blancs
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Blanc de Noirs
+                </a>
+              </li>
+              <li>
+                <a
+                  data-underline-link
+                  href='#selection'
+                  class='regular text-off-white'
+                  data-split='heading'
+                  data-split-reveal='lines'
+                  data-split-start='clamp(top 90%)'
+                >
+                  Prestige Cuvée
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class='custom-grid items-center gap-y-4'>
+          <div class='col-start-1 col-span-2'>
+            <p
+              data-split='heading'
+              data-split-reveal='lines'
+              data-split-start='clamp(top 95%)'
+              class='regular text-off-white'
+            >Maison Éclat © 2026
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</div>
+
+  <script>
+    // Decode all images off the main thread — JPEG decoding is
+    // expensive; doing it async means it never steals a scroll frame.
+    document.querySelectorAll('img').forEach(function (img) {
+      if (!img.getAttribute('decoding')) img.decoding = 'async';
+    });
+  </script>
+  <script>
+    // Smooth-scroll for all internal anchor links, accounting for the fixed nav height.
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest('a[href^="#"]');
+      if (!link) return;
+      var hash = link.getAttribute('href');
+      if (hash === '#') return;
+      var target = document.querySelector(hash);
+      if (!target) return;
+      e.preventDefault();
+      var navHeight = 80;
+      var targetTop = target.getBoundingClientRect().top + window.scrollY - navHeight;
+      window.scrollTo({ top: targetTop, behavior: 'smooth' });
+
+      // Close mobile menu if open
+      var hamburger = document.querySelector('[data-hamburger-toggle]');
+      var mobileMenu = document.querySelector('[data-mobile-menu]');
+      var nav = document.querySelector('[data-navigation]');
+      if (hamburger && hamburger.classList.contains('is-open')) {
+        hamburger.classList.remove('is-open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        mobileMenu && mobileMenu.classList.remove('is-open');
+        nav && nav.classList.remove('menu-open');
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
+  <script>
+    document.querySelectorAll('[data-newsletter-form]').forEach(function (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        var input = form.querySelector('input[type="email"]');
+        var note = form.querySelector('[data-form-note]');
+
+        if (input) input.value = '';
+        if (note) note.textContent = 'Thank you. Marta will write when the next selection opens.';
+      });
+    });
+  </script>
+</body>
+</html>

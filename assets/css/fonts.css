@@ -1,0 +1,64 @@
+@font-face {
+  font-family: "sloop-script-one";
+  src: url("../fonts/sloop-script-one-400.woff2") format("woff2");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "interstate";
+  src: url("../fonts/interstate-400.woff2") format("woff2");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "interstate";
+  src: url("../fonts/interstate-400-italic.woff2") format("woff2");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "interstate-condensed";
+  src: url("../fonts/interstate-condensed-500.woff2") format("woff2");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "interstate-condensed";
+  src: url("../fonts/interstate-condensed-500-italic.woff2") format("woff2");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 500;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "Lexend Giga";
+  src: url("../fonts/lexend-giga-400.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.tk-sloop-script-one {
+  font-family: "sloop-script-one", sans-serif;
+}
+
+.tk-interstate {
+  font-family: "interstate", sans-serif;
+}
+
+.tk-interstate-condensed {
+  font-family: "interstate-condensed", sans-serif;
+}
